@@ -1,0 +1,42 @@
+problem,method,reached_target,iterations,gradient_evals,line_search_f_evals,hessian_evals,time_ms,final_gap
+least squares kappa=1e1,GD fixed step 1/L,True,64,65,0,0,5.424,1.608e-07
+least squares kappa=1e1,GD + Armijo,True,64,65,128,0,7.234,1.608e-07
+least squares kappa=1e1,GD + Goldstein,True,22,23,66,0,3.613,1.518e-07
+least squares kappa=1e1,Steepest descent (exact step),True,34,35,0,0,3.591,1.835e-07
+least squares kappa=1e1,Linear CG (exact step),True,14,15,0,0,1.847,1.318e-07
+least squares kappa=1e1,Nonlinear CG + Armijo,True,24,25,48,0,3.997,1.472e-07
+least squares kappa=1e1,Newton,True,1,2,0,1,58.987,4.163e-17
+least squares kappa=1e2,GD fixed step 1/L,True,550,551,0,0,43.767,9.974e-08
+least squares kappa=1e2,GD + Armijo,True,550,551,1100,0,89.233,9.974e-08
+least squares kappa=1e2,GD + Goldstein,True,152,153,513,0,33.385,7.900e-08
+least squares kappa=1e2,Steepest descent (exact step),True,277,278,0,0,40.122,9.957e-08
+least squares kappa=1e2,Linear CG (exact step),True,37,38,0,0,4.13,7.581e-08
+least squares kappa=1e2,Nonlinear CG + Armijo,True,79,80,158,0,10.886,9.523e-08
+least squares kappa=1e2,Newton,True,1,2,0,1,51.538,0.000e+00
+least squares kappa=1e3,GD fixed step 1/L,True,4500,4501,0,0,365.61,6.527e-08
+least squares kappa=1e3,GD + Armijo,True,4500,4501,9000,0,641.785,6.527e-08
+least squares kappa=1e3,GD + Goldstein,True,1135,1136,3891,0,192.877,6.521e-08
+least squares kappa=1e3,Steepest descent (exact step),True,2242,2243,0,0,257.469,6.528e-08
+least squares kappa=1e3,Linear CG (exact step),True,80,81,0,0,7.738,4.336e-08
+least squares kappa=1e3,Nonlinear CG + Armijo,True,233,234,466,0,43.379,6.464e-08
+least squares kappa=1e3,Newton,True,1,2,0,1,49.078,0.000e+00
+least squares kappa=1e4,GD fixed step 1/L,False,20000,20001,0,0,6027.165,6.622e-06
+least squares kappa=1e4,GD + Armijo,False,20000,20001,40000,0,8166.553,6.622e-06
+least squares kappa=1e4,GD + Goldstein,True,11214,11215,38323,0,6705.352,4.887e-08
+least squares kappa=1e4,Steepest descent (exact step),False,20000,20001,0,0,6101.974,8.206e-08
+least squares kappa=1e4,Linear CG (exact step),True,166,167,0,0,45.192,4.756e-08
+least squares kappa=1e4,Nonlinear CG + Armijo,True,694,695,1388,0,298.611,4.806e-08
+least squares kappa=1e4,Newton,True,1,2,0,1,53.577,0.000e+00
+least squares kappa=1e5,GD fixed step 1/L,False,20000,20001,0,0,4319.254,6.201e-04
+least squares kappa=1e5,GD + Armijo,False,20000,20001,40000,0,7013.337,6.201e-04
+least squares kappa=1e5,GD + Goldstein,False,20000,20001,69323,0,9203.606,6.978e-05
+least squares kappa=1e5,Steepest descent (exact step),False,20000,20001,0,0,6155.992,3.086e-04
+least squares kappa=1e5,Linear CG (exact step),True,330,331,0,0,108.112,3.718e-08
+least squares kappa=1e5,Nonlinear CG + Armijo,True,2075,2076,4150,0,720.925,3.924e-08
+least squares kappa=1e5,Newton,True,1,2,0,1,36.568,2.776e-17
+logistic regression (breast cancer),GD fixed step 1/L,True,1670,1671,0,0,426.277,5.929e-09
+logistic regression (breast cancer),GD + Armijo,True,511,512,1022,0,187.532,5.897e-09
+logistic regression (breast cancer),GD + Goldstein,True,34,35,174,0,19.217,4.627e-09
+logistic regression (breast cancer),Nonlinear CG + Armijo,True,74,75,148,0,27.357,4.949e-09
+logistic regression (breast cancer),Newton + Armijo,True,7,8,14,7,5.204,1.471e-13
+logistic regression (breast cancer),Newton pure (step 1),True,7,8,0,7,3.543,1.471e-13

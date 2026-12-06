@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "cv_folds": 5,
+  "n_train": 456,
+  "n_test": 113,
+  "selected_hyperparameters": {
+    "knn_k": 3,
+    "ridge_lambda_least_squares": 0.0,
+    "ridge_lambda_logistic": 0.01
+  },
+  "best_model_by_cv": "LogReg: PCA(10) + Newton",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "matplotlib": "3.10.9",
+    "scikit-learn": "1.8.0",
+    "mlscratch": "1.0.0"
+  }
+}

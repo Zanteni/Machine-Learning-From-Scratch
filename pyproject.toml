@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlscratch"
+version = "1.0.0"
+description = "Classical machine learning and numerical optimisation from scratch with NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# scikit-learn: the two baselines in scripts/train.py and the reference checks in tests/
+dev = ["scikit-learn>=1.4", "pytest>=8"]
+notebooks = ["pandas>=2.0", "seaborn>=0.13", "jupyter"]
+
+[project.urls]
+Repository = "https://github.com/Zanteni/Machine-Learning-From-Scratch"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
